@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Goetia Oracle</title>
+</head>
+<body>
+  <h1>Goetia Oracle</h1>
+  <p>Click the button to receive a randomly selected Goetic spirit.</p>
+  <button onclick="oracle()">Try the Oracle</button>
+  <p id="result"></p>
+
+  <script>
+    const spirits = [
+      { name: "Baal", desc: "Invisibility, leadership, and command." },
+      { name: "Agares", desc: "Movement, languages, and decline of dignities." },
+      { name: "Vassago", desc: "Reveals lost things and future matters." }
+    ];
+
+    function oracle() {
+      const s = spirits[Math.floor(Math.random() * spirits.length)];
+      document.getElementById("result").innerHTML =
+        "<strong>" + s.name + "</strong>: " + s.desc;
+    }
+  </script>
+</body>
+</html>
