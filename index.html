@@ -3,41 +3,66 @@
 <head>
   <meta charset="UTF-8">
   <title>Goetia Oracle</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Georgia, serif;
+      background: #111;
+      color: #eee;
+      text-align: center;
+      padding: 40px;
+    }
+    button {
+      padding: 12px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+    #result {
+      margin-top: 30px;
+      font-size: 18px;
+      line-height: 1.5;
+    }
+  </style>
 </head>
 <body>
+
   <h1>Goetia Oracle</h1>
-  <p>Click the button to receive a randomly selected Goetic spirit.</p>
+  <p>Click the button to receive a Goetic oracle message.</p>
+
   <button onclick="oracle()">Try the Oracle</button>
-  <p id="result"></p>
+
+  <div id="result"></div>
 
   <script>
     const spirits = [
-  {
-    name: "Baal",
-    domain: "Protection & Defense",
-    oracle: "Hold your power quietly. Act without announcing your intentions."
-  },
-  {
-    name: "Agares",
-    domain: "Movement & Change",
-    oracle: "Break inertia. Move first, even if the path is imperfect."
-  },
-  {
-    name: "Vassago",
-    domain: "Revelation",
-    oracle: "What was lost can be found. Pay attention to subtle signs today."
-  }
-]
-
+      {
+        name: "Baal",
+        domain: "Protection & Authority",
+        oracle: "Hold your power quietly. Act without announcing your intentions."
+      },
+      {
+        name: "Agares",
+        domain: "Movement & Change",
+        oracle: "Break inertia. Move first, even if the path is imperfect."
+      },
+      {
+        name: "Vassago",
+        domain: "Revelation",
+        oracle: "What was lost can be found. Pay attention to subtle signs today."
+      }
+    ];
 
     function oracle() {
       const s = spirits[Math.floor(Math.random() * spirits.length)];
       document.getElementById("result").innerHTML =
-        ""<strong>" + s.name + "</strong><br>" +
-"<em>" + s.domain + "</em><br><br>" +
-"Oracle: " + s.oracle;
-
+        "<strong>" + s.name + "</strong><br>" +
+        "<em>" + s.domain + "</em><br><br>" +
+        s.oracle;
     }
   </script>
+
 </body>
 </html>
+
+    
