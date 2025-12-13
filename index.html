@@ -33,7 +33,10 @@
     function oracle() {
       const s = spirits[Math.floor(Math.random() * spirits.length)];
       document.getElementById("result").innerHTML =
-        "<strong>" + s.name + "</strong>: " + s.desc;
+        ""<strong>" + s.name + "</strong><br>" +
+"<em>" + s.domain + "</em><br><br>" +
+"Oracle: " + s.oracle;
+
     }
   </script>
 </body>
