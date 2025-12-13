@@ -12,10 +12,23 @@
 
   <script>
     const spirits = [
-      { name: "Baal", desc: "Invisibility, leadership, and command." },
-      { name: "Agares", desc: "Movement, languages, and decline of dignities." },
-      { name: "Vassago", desc: "Reveals lost things and future matters." }
-    ];
+  {
+    name: "Baal",
+    domain: "Protection & Defense",
+    oracle: "Hold your power quietly. Act without announcing your intentions."
+  },
+  {
+    name: "Agares",
+    domain: "Movement & Change",
+    oracle: "Break inertia. Move first, even if the path is imperfect."
+  },
+  {
+    name: "Vassago",
+    domain: "Revelation",
+    oracle: "What was lost can be found. Pay attention to subtle signs today."
+  }
+]
+
 
     function oracle() {
       const s = spirits[Math.floor(Math.random() * spirits.length)];
